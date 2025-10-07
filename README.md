@@ -29,3 +29,15 @@ Install them as follows:
     ```
 
   - Visit [munki/munki-pkg](https://github.com/munki/munki-pkg) additional information
+
+## How it works
+
+The plain repo consists of just a bunch of example files.
+In essence, these files are the most important ones:
+
+- `make_pkg.sh`: The build script to automate the steps necessary for building your PKG
+- `pkg-root/build-info.yaml`: The building instructions munkipkg and make_pkg.sh use for building the PKG
+- `pkg-root/dist`: Folder to store additional files for customizing the Installer UI
+- `pkg-root/payload`: Contains the files to be packaged
+  - Ensure that the target path is reflected here, e.g. if you want to install something into `/Applications`, add a folder _Applications_ and drop your files into that folder.
+- `pkg-root/scripts`: Place your `preinstall` or `postinstall` scripts here (without any extensions)
