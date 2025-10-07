@@ -1,0 +1,14 @@
+name: pkg-base.intermediate.pkg
+identifier: com.example.pkg.base
+version: "1.0"
+distribution_style: false
+install_location: /
+ownership: recommended
+postinstall_action: none
+preserve_xattr: false
+suppress_bundle_relocation: true
+
+welcome_message: |
+  <welcome file="welcome.example.rtf"/>
+conclusion_message: |
+  <conclusion file="conclusion.example.rtf"/>

@@ -1,0 +1,4 @@
+#!/bin/bash
+
+echo "I'm just an example. I do nothing!"
+exit 0

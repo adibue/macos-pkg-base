@@ -1,0 +1,2 @@
+I'm just an example text file.
+If built as a .pkg, I will install to "/tmp/example.txt"
